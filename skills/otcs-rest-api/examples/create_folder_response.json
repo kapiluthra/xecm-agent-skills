@@ -1,0 +1,17 @@
+{
+  "results": {
+    "data": {
+      "properties": {
+        "id": 12345,
+        "name": "2025 Reports",
+        "type": 136,
+        "type_name": "Folder",
+        "parent_id": 67890,
+        "create_date": "2025-06-01T09:00:00",
+        "modify_date": "2025-06-01T09:00:00",
+        "owner_user_id": 1001,
+        "description": "Annual and quarterly reports"
+      }
+    }
+  }
+}

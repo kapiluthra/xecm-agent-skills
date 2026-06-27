@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# Secrets & credentials
+.env.*
+*.key
+*.pem
+*.crt
+secrets.json
+credentials.json
+
+# Agent memory / recall
+.recall/
+.claude/memory/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+*.log
+
+# Distribution
+*.tar.gz
+*.zip

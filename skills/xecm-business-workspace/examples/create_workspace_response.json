@@ -1,0 +1,17 @@
+{
+  "results": {
+    "data": {
+      "properties": {
+        "id": 300001,
+        "name": "Vendor: Acme Supplies",
+        "type": 848,
+        "type_name": "Business Workspace",
+        "parent_id": 200000,
+        "ext_system_id": "ERP",
+        "ext_object_id": "V-00042",
+        "ext_object_type": "Vendor",
+        "create_date": "2025-06-01T09:00:00"
+      }
+    }
+  }
+}

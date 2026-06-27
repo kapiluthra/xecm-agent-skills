@@ -1,0 +1,84 @@
+{
+  "name": "xecm-agent-skills",
+  "display_name": "OpenText Content Management / xECM Agent Skills",
+  "description": "Runtime-agnostic Agent Skills for OpenText Content Management (OTCS) and Extended ECM — covering REST API, ACL permissions, categories, search, Business Workspaces, RAG/AI retrieval, admin ops, and content workflows.",
+  "version": "1.0.0",
+  "author": "Kapil Uthra",
+  "license": "MIT",
+  "homepage": "https://github.com/kapiluthra/xecm-agent-skills",
+  "skills_directory": "skills",
+  "skills": [
+    {
+      "name": "otcs-rest-api",
+      "path": "skills/otcs-rest-api/SKILL.md",
+      "description": "OpenText Content Management REST API — authentication, node CRUD, write contract, pagination, error handling"
+    },
+    {
+      "name": "otcs-acl-permissions",
+      "path": "skills/otcs-acl-permissions/SKILL.md",
+      "description": "ACL rights model — read and set permissions, explicit vs inherited, group resolution"
+    },
+    {
+      "name": "otcs-categories-attributes",
+      "path": "skills/otcs-categories-attributes/SKILL.md",
+      "description": "Category and attribute operations — key patterns, single/multi-value, set/update/clear"
+    },
+    {
+      "name": "otcs-search",
+      "path": "skills/otcs-search/SKILL.md",
+      "description": "Search API — Livelink query syntax, OTSQL, faceted search, pagination"
+    },
+    {
+      "name": "xecm-business-workspace",
+      "path": "skills/xecm-business-workspace/SKILL.md",
+      "description": "Business Workspace creation, template resolution, external-object linking"
+    },
+    {
+      "name": "acl-aware-retrieval",
+      "path": "skills/acl-aware-retrieval/SKILL.md",
+      "description": "Permission-gated RAG retrieval — enforce ACL at query time, vector-store metadata filtering"
+    },
+    {
+      "name": "document-parsing-ecm",
+      "path": "skills/document-parsing-ecm/SKILL.md",
+      "description": "Document parsing for ECM content — PDF, Office, EML/MSG, images; parser tradeoffs"
+    },
+    {
+      "name": "chunk-quality-metrics",
+      "path": "skills/chunk-quality-metrics/SKILL.md",
+      "description": "Chunk quality scoring framework — tiered metrics, pipeline wiring"
+    },
+    {
+      "name": "proposition-extraction",
+      "path": "skills/proposition-extraction/SKILL.md",
+      "description": "RAPTOR-style proposition extraction prompts for ECM document types"
+    },
+    {
+      "name": "otcs-index-health",
+      "path": "skills/otcs-index-health/SKILL.md",
+      "description": "Search index health — iPool architecture, rebuild triggers, OTSE error codes"
+    },
+    {
+      "name": "otcs-sql-tuning",
+      "path": "skills/otcs-sql-tuning/SKILL.md",
+      "description": "SQL Server tuning for the OTCS schema — LLAttrData, CatRegionMap, index tips"
+    },
+    {
+      "name": "otcs-certificate-deployment",
+      "path": "skills/otcs-certificate-deployment/SKILL.md",
+      "description": "SSL/TLS certificate rotation patterns for OTCS/xECM servers"
+    },
+    {
+      "name": "smart-metadata-suggester",
+      "path": "skills/smart-metadata-suggester/SKILL.md",
+      "description": "AI-driven metadata suggestion using the OTCS write contract and attribute key patterns"
+    },
+    {
+      "name": "content-migration",
+      "path": "skills/content-migration/SKILL.md",
+      "description": "Large-scale content migration — checkpointing, zero-loss verification, generic patterns"
+    }
+  ],
+  "tags": ["opentext", "otcs", "xecm", "ecm", "content-management", "rag", "ai-agents"],
+  "min_claude_version": "claude-haiku-4-5"
+}

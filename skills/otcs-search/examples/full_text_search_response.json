@@ -1,0 +1,25 @@
+{
+  "collection": {
+    "paging": {
+      "limit": 25,
+      "page": 1,
+      "page_total": 3,
+      "total_count": 62
+    }
+  },
+  "results": [
+    {
+      "data": {
+        "properties": {
+          "id": 99001,
+          "name": "Annual Report 2025.pdf",
+          "type": 0,
+          "type_name": "Document",
+          "parent_id": 12345,
+          "modify_date": "2025-11-01T10:00:00",
+          "size": 2048000
+        }
+      }
+    }
+  ]
+}

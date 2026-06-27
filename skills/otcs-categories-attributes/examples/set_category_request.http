@@ -1,0 +1,6 @@
+### Apply category 12345 to node 67890
+POST https://otcs.example.com/otcs/cs.exe/api/v2/nodes/67890/categories
+OTCSTicket: <OTCSTicket>
+Content-Type: application/x-www-form-urlencoded
+
+body={"category_id":12345,"roles":{"categories":{"12345":{"12345_2":"Project Alpha","12345_3":"2025-06-01T00:00:00","12345_4":["Draft","Under Review"]}}}}

@@ -1,0 +1,5 @@
+### Authenticate and obtain OTCSTicket
+POST https://otcs.example.com/otcs/cs.exe/api/v1/auth
+Content-Type: application/x-www-form-urlencoded
+
+username=svc-account&password=<your-password>

@@ -1,0 +1,6 @@
+### Create a Business Workspace linked to an external vendor record
+POST https://otcs.example.com/otcs/cs.exe/api/v2/businessworkspaces
+OTCSTicket: <OTCSTicket>
+Content-Type: application/x-www-form-urlencoded
+
+body={"template_id":101234,"parent_id":200000,"name":"Vendor: Acme Supplies","ext_system_id":"ERP","ext_object_id":"V-00042","ext_object_type":"Vendor"}

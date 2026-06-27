@@ -1,0 +1,4 @@
+### Full-text search with metadata filter
+GET https://otcs.example.com/otcs/cs.exe/api/v2/search?where=annual+report&where_facet=12345_4%3D'Approved'&limit=25&page=1
+OTCSTicket: <OTCSTicket>
+Accept: application/json
